@@ -5,19 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Minimalist | Modern E-commerce</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="search.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="search.js" defer></script>
 </head>
 <body>
     <!-- Header & Navigation -->
     <header class="header">
         <nav class="nav">
             <div class="nav-brand">
-                <h2>MINIMALIST</h2>
+                <h2>TRENDLOOM</h2>
             </div>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#products">Shop</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="about-us.html">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="nav-icons">
@@ -46,6 +48,19 @@
             </div>
         </div>
     </section>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay">
+        <div class="search-container">
+            <div class="search-header">
+                <input type="text" class="search-input" placeholder="Search products...">
+                <button class="close-search">
+                    <span>×</span>
+                </button>
+            </div>
+            <div class="search-results"></div>
+        </div>
+    </div>
 
     <!-- Shopping Cart Sidebar -->
     <div class="cart-sidebar" id="cart-sidebar">
